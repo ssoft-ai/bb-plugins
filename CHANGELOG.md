@@ -10,3 +10,9 @@ heading names the plugin and its version, `## [<name> X.Y.Z] - YYYY-MM-DD`, tagg
 plugin.
 
 ## [Unreleased]
+
+### Added
+
+- `claude-account`: an Account entry in the thread menu of a Claude Code thread on the bb
+  server's machine runs the thread under a claude-accounts account from its next turn, and
+  a row under the thread header names the thread's account.
